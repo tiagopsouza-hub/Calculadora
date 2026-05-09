@@ -1,0 +1,11 @@
+{
+    "nome": "Tiago",
+    "idade": 20,
+    "endereço":{
+        "país": "Brasil",
+        "estado": "São Paulo",
+        "cidade": "Sumaré"
+    },
+    "conhecimento": ["Sql", "Java", "JavaScript", "CSS", "XML", "Banco de dados", "Python"]
+    
+}
